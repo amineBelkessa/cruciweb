@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+#grid {
+    margin: 20px auto;
+    display: table;
+}
+
+#grid table {
+    border-collapse: collapse;
+}
+
+#grid td {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #000;
+    text-align: center;
+}
+
+.black-cell {
+    background-color: #000;
+}
+
+.grid-cell {
+    width: 100%;
+    height: 100%;
+    border: none;
+    text-align: center;
+    font-size: 16px;
+}
